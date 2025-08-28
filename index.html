@@ -1,0 +1,381 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <title>Shashvik's Superman Birthday Invitation</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Montserrat:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+    rel="stylesheet"
+  />
+  <style>
+    body {
+      font-family: "Montserrat", sans-serif;
+      background: linear-gradient(135deg, #001f4d 0%, #001a3d 100%);
+      min-height: 100vh;
+      padding: 1rem;
+      color: #f9f7f1;
+      overflow-x: hidden;
+    }
+    .golden-text {
+      font-family: "Fredoka One", cursive;
+      font-weight: 700;
+      font-size: 2.75rem;
+      background: linear-gradient(
+        90deg,
+        #ffd700,
+        #ffec8b,
+        #ffd700,
+        #ffec8b,
+        #ffd700
+      );
+      background-size: 400% 100%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: shimmer 4s linear infinite;
+      text-shadow: 0 0 8px #ffd700, 0 0 15px #ffec8b;
+    }
+    .golden-subtitle {
+      font-family: "Fredoka One", cursive;
+      font-weight: 700;
+      font-size: 1.75rem;
+      color: #ff4d4d;
+      text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.7);
+    }
+    @keyframes shimmer {
+      0% {
+        background-position: 0% 0%;
+      }
+      100% {
+        background-position: 400% 0%;
+      }
+    }
+    .twinkle-star {
+      position: absolute;
+      width: 12px;
+      height: 12px;
+      background: radial-gradient(
+        circle,
+        #fffacd 0%,
+        #ffd700 40%,
+        transparent 70%
+      );
+      border-radius: 50%;
+      filter: drop-shadow(0 0 4px #ffd700);
+      animation: twinkle 3s infinite ease-in-out;
+      opacity: 0.8;
+    }
+    .twinkle-star:nth-child(odd) {
+      animation-delay: 1.5s;
+    }
+    @keyframes twinkle {
+      0%,
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+      50% {
+        opacity: 0.5;
+        transform: scale(1.3);
+      }
+    }
+    .balloon {
+      position: absolute;
+      animation: floatUp 6s ease-in-out infinite;
+      filter: drop-shadow(0 0 6px rgba(255, 215, 0, 0.7));
+      border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    }
+    .balloon1 {
+      width: 50px;
+      height: 70px;
+      background: linear-gradient(135deg, #ff4d4d, #ff9999);
+      left: 10%;
+      bottom: -80px;
+      animation-delay: 0s;
+    }
+    .balloon2 {
+      width: 45px;
+      height: 65px;
+      background: linear-gradient(135deg, #ffd700, #fffacd);
+      left: 30%;
+      bottom: -90px;
+      animation-delay: 2s;
+    }
+    .balloon3 {
+      width: 55px;
+      height: 75px;
+      background: linear-gradient(135deg, #4d94ff, #99c2ff);
+      left: 50%;
+      bottom: -85px;
+      animation-delay: 1s;
+    }
+    .balloon4 {
+      width: 48px;
+      height: 68px;
+      background: linear-gradient(135deg, #ffb347, #ffd27f);
+      left: 70%;
+      bottom: -80px;
+      animation-delay: 3s;
+    }
+    .balloon5 {
+      width: 52px;
+      height: 72px;
+      background: linear-gradient(135deg, #ff6666, #ffb3b3);
+      left: 85%;
+      bottom: -90px;
+      animation-delay: 1.5s;
+    }
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) translateX(0) rotate(0deg);
+        opacity: 1;
+      }
+      50% {
+        transform: translateY(-120px) translateX(10px) rotate(10deg);
+        opacity: 0.8;
+      }
+      100% {
+        transform: translateY(0) translateX(0) rotate(0deg);
+        opacity: 1;
+      }
+    }
+    .card-border {
+      border: 5px solid #ffd700;
+      border-radius: 2rem;
+      box-shadow: 0 0 15px #ffd700aa;
+      background: #001a3d;
+      position: relative;
+      overflow: hidden;
+      padding: 2rem 2.5rem;
+    }
+    .comic-panel-border {
+      border: 5px solid #ffd700;
+      border-radius: 1.5rem;
+      box-shadow: 0 0 12px #ffd700cc;
+      background: #00225a;
+      padding: 2rem 2rem;
+      position: relative;
+      color: #fff9e6;
+    }
+    .details-text {
+      font-weight: 600;
+      font-size: 1.125rem;
+      color: #ffec8b;
+      line-height: 1.6;
+    }
+    .hosted-text {
+      font-style: italic;
+      font-size: 1rem;
+      color: #ffd966;
+      margin-top: 1.5rem;
+      line-height: 1.5;
+    }
+    .bold-exciting {
+      font-weight: 700;
+      font-size: 1.5rem;
+      color: #ff4d4d;
+      text-align: center;
+      text-shadow: 0 0 6px #ff4d4d;
+    }
+    .fun-playful {
+      font-weight: 600;
+      font-size: 1.25rem;
+      color: #ffec8b;
+      text-align: center;
+      margin-top: 0.5rem;
+      text-shadow: 0 0 5px #ffd700;
+    }
+    .superman-logo {
+      display: block;
+      margin: 0 auto 1.5rem auto;
+      width: 140px;
+      height: 140px;
+      filter: drop-shadow(0 0 10px #ffd700);
+      transition: filter 0.3s ease-in-out;
+    }
+    .superman-logo:hover {
+      filter: drop-shadow(0 0 25px #ffd700);
+    }
+    .confetti-piece {
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
+      opacity: 0.9;
+      animation: confettiFall 5s linear infinite;
+      filter: drop-shadow(0 0 4px #ffd700);
+    }
+    .confetti1 {
+      background: #ff4d4d;
+      left: 15%;
+      top: 10%;
+      animation-delay: 0s;
+    }
+    .confetti2 {
+      background: #ffd700;
+      left: 40%;
+      top: 5%;
+      animation-delay: 1.5s;
+    }
+    .confetti3 {
+      background: #4d94ff;
+      left: 65%;
+      top: 15%;
+      animation-delay: 3s;
+    }
+    .confetti4 {
+      background: #ffb347;
+      left: 80%;
+      top: 8%;
+      animation-delay: 2s;
+    }
+    @keyframes confettiFall {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(120vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body class="flex flex-col items-center justify-center gap-12 px-4 py-8">
+  <!-- Balloons -->
+  <div aria-hidden="true" class="balloon balloon1"></div>
+  <div aria-hidden="true" class="balloon balloon2"></div>
+  <div aria-hidden="true" class="balloon balloon3"></div>
+  <div aria-hidden="true" class="balloon balloon4"></div>
+  <div aria-hidden="true" class="balloon balloon5"></div>
+
+  <!-- Confetti -->
+  <div aria-hidden="true" class="confetti-piece confetti1"></div>
+  <div aria-hidden="true" class="confetti-piece confetti2"></div>
+  <div aria-hidden="true" class="confetti-piece confetti3"></div>
+  <div aria-hidden="true" class="confetti-piece confetti4"></div>
+
+  <!-- Twinkling stars -->
+  <div
+    aria-hidden="true"
+    class="twinkle-star"
+    style="top: 10%; left: 12%; animation-delay: 0s"
+  ></div>
+  <div
+    aria-hidden="true"
+    class="twinkle-star"
+    style="top: 20%; left: 40%; animation-delay: 1.5s"
+  ></div>
+  <div
+    aria-hidden="true"
+    class="twinkle-star"
+    style="top: 15%; left: 70%; animation-delay: 3s"
+  ></div>
+  <div
+    aria-hidden="true"
+    class="twinkle-star"
+    style="top: 30%; left: 85%; animation-delay: 2s"
+  ></div>
+
+  <!-- Front of the Card -->
+  <section
+    aria-label="Front of the birthday invitation card"
+    class="w-full max-w-md card-border text-center relative"
+  >
+    <img
+      src="https://storage.googleapis.com/a1aa/image/4b745c7a-e302-4ea7-c836-d2cc247fde20.jpg"
+      alt="Large 3D Superman logo glowing bright yellow and red on deep blue background"
+      class="superman-logo"
+      loading="lazy"
+      width="140"
+      height="140"
+    />
+    <h1 class="golden-text select-none">
+      Join Us for a Super Celebration!
+    </h1>
+    <p class="golden-subtitle mt-3 select-none">
+      It's a Bird! It's a Plane! It's Shashvik's Birthday!
+    </p>
+  </section>
+
+  <!-- Inside of the Card -->
+  <section
+    aria-label="Inside of the birthday invitation card"
+    class="w-full max-w-md comic-panel-border"
+  >
+    <h2 class="golden-text text-3xl mb-6 select-none" style="font-size: 2.5rem">
+      Calling All Superheroes!
+    </h2>
+    <p class="details-text mb-4 select-none">
+      You are invited to celebrate the 8th birthday of our little superhero,
+      Shashvik!
+    </p>
+    <div class="details-text space-y-2 select-none">
+      <p>
+        <span class="font-bold">Date:</span> September 8, 2025
+      </p>
+      <p>
+        <span class="font-bold">Day:</span> Saturday
+      </p>
+      <p>
+        <span class="font-bold">Time:</span> 6:30 PM to 7:30 PM
+      </p>
+      <p>
+        <span class="font-bold">Place:</span> Thatchur
+      </p>
+    </div>
+    <div class="hosted-text text-center mt-8 select-none">
+      <p>Hosted by:</p>
+      <p>Gnanasekar (Dad)</p>
+      <p>Praveena (Mom)</p>
+      <p>Santhosh Kumar (DME)</p>
+      <p>Yuvarani (B.Sc. C.S.)</p>
+    </div>
+  </section>
+
+  <!-- Back of the Card -->
+  <section
+    aria-label="Back of the birthday invitation card"
+    class="w-full max-w-md comic-panel-border"
+  >
+    <p class="bold-exciting select-none">
+      Get ready for an action-packed adventure!
+    </p>
+    <p class="fun-playful select-none mt-3">
+      Come dressed as your favorite character!
+    </p>
+    <div
+      aria-hidden="true"
+      class="absolute top-6 left-6 text-yellow-400 text-3xl opacity-80"
+      title="Superhero mask icon"
+    >
+      <i class="fas fa-mask icon-glow"></i>
+    </div>
+    <div
+      aria-hidden="true"
+      class="absolute top-6 right-6 text-yellow-400 text-3xl opacity-80"
+      title="Superhero shield icon"
+    >
+      <i class="fas fa-shield-alt icon-glow"></i>
+    </div>
+    <div
+      aria-hidden="true"
+      class="absolute bottom-6 left-6 text-yellow-400 text-3xl opacity-80"
+      title="Superhero lightning bolt icon"
+    >
+      <i class="fas fa-bolt icon-glow"></i>
+    </div>
+    <div
+      aria-hidden="true"
+      class="absolute bottom-6 right-6 text-yellow-400 text-3xl opacity-80"
+      title="Superhero cape icon"
+    >
+      <i class="fas fa-tshirt icon-glow"></i>
+    </div>
+  </section>
+</body>
+</html>
